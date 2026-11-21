@@ -552,7 +552,7 @@ Returns a random koala from https://animality.xyz/. Because, koalas.
 ## letterboxd
 Pulls user info from [Letterboxd](https://letterboxd.com)
 
-`letterboxd username`
+`.letterboxd username`
 
 ```html
 <colonel> .letterboxd colonelmortimer
@@ -812,6 +812,7 @@ You can replace @role with the roleId if you don't want your message to ping the
 
 ## roll
 Rolls the dice. Defaults to a 6 sided die but you can supply the # of sides.
+
 `.roll 20` `.roll 6d20` `.roll 20 37 100 42`
 
 ```html
@@ -936,6 +937,8 @@ Terminates your user data (weather settings, quotes, timers, etc)
 ## time
 Gets the current time for you or another user, if a timezone has been set (See [weather](#weather) for location setting which will configure your timezone)
 
+`.time` `.time @user`
+
 ```html
 <bert> .time
 <UB3R-B0T> Current time: 17:45 (UTC -07:00:00)
@@ -1020,6 +1023,8 @@ Tracks packages! Works with FedEx, DHL, Ontrac, UPS, and USPS packages too! To s
 ## trakt
 Gets a user's recently watched content from https://trakt.tv
 
+`.trakt username`
+
 ```html
 <asci> .trakt
 <UB3R-B0T> >> Last watched: a thing
@@ -1086,6 +1091,8 @@ Gets the bot's current uptime.
 ## userinfo
 Displays some general info about the user (joined date, avatar, etc).
 
+`.userinfo`
+
 ```html
 <bucky> .userinfo 
 <UB3R-B0T> bucky#1337 {
@@ -1097,6 +1104,8 @@ Displays some general info about the user (joined date, avatar, etc).
 
 ## vblk
 Vibe links. Supply a phrase (perhaps relevant to current conversation) to generate a vibe link which redirects to a buest guess desintation. [Powered by https://vb.lk/](https://vb.lk/)
+
+`.vblk terms`
 
 ```html
 <ms> .vblk always has been
@@ -1136,6 +1145,8 @@ Or to clear your location entirely, use `clear` or `remove`
 Setting your weather location will additionally set your timezone, used for time lookup and for reminders (see [timer](#timer) )
 
 Aliases: `w` `sw` `fw` `nw`
+
+`.w` `.w location`
 
 ```html
 <moiph> .w 61820
