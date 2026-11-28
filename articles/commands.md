@@ -772,6 +772,24 @@ Rant at the bot. He's a good listener.
 <UB3R-B0T> D:
 ```
 
+## recipe
+Searches for recipes using TheMealDB and Spoonacular
+
+`.recipe <recipe name>` `.recipe random` `.recipe <meal id>` `.recipe ingredients <ingredient1, ingredient2>`
+
+Recipe results include ingredients, measurements, instructions, image, and source link
+
+```html
+<yellobird> .recipe gingerbread waffles
+<UB3R-B0T> ... bunch of recipe info ...
+<yellobird> .recipe random
+<UB3R-B0T> Beef and Mustard Pie
+<yellobird> .recipe ingredients chicken, rice, garlic
+<UB3R-B0T> Chicken Fried Rice
+```
+
+Recipe data and imagery are provided by [TheMealDB](https://www.themealdb.com/) or [Spoonacular](https://spoonacular.com/food-api)
+
 ## redpanda
 Returns a random red panda from https://api.animality.xyz/. Because, red pandas.
 
