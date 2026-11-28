@@ -207,6 +207,32 @@ Get a compliment. (Thanks to http://www.madsci.org/cgi-bin/cgiwrap/~lynn/jardin/
 has a calming effect on my rabies.
 ```
 
+## convert
+Converts values between units, data sizes, time durations, and ISO currency codes
+
+`.convert value from to`
+
+- Temperature: `C`, `F`, `K`
+- Length: `mm`, `cm`, `m`, `km`, `in`, `ft`, `yd`, `mi`
+- Mass: `mg`, `g`, `kg`, `oz`, `lb`
+- Volume: `ml`, `l`, `tsp`, `tbsp`, `cup`, `pt`, `qt`, `gal`
+- Speed: `m/s`, `km/h`, `mph`, `kn`
+- Time: `ms`, `s`, `min`, `h`, `d`, `wk`
+- Data sizes: `B`, `KB`, `MB`, `GB`, `TB`, `PB`, `EB`, `ZB`, `YB`
+
+Currency conversions use current reference rates and accept three-letter ISO currency codes
+
+```html
+<mrcakeslayer> .convert 72 f c
+<UB3R-B0T> 72 F = 22.222222 C
+<mrcakeslayer> .convert 72f c
+<UB3R-B0T> 72 F = 22.222222 C
+<mrcakeslayer> .convert 2 tb gb
+<UB3R-B0T> 2 TB = 2048 GB
+<mrcakeslsayer> .convert 100 usd eur
+<UB3R-B0T> 100 USD = 92.14 EUR (rate: 0.9214, as of 2026-11-27)
+```
+
 ## cowsay
 Moo.
 
