@@ -1064,6 +1064,24 @@ Tracks packages! Works with FedEx, DHL, Ontrac, UPS, and USPS packages too! To s
            @ 10/1/2009 3:43 P.M. for ARRIVAL SCAN
 ```
 
+## wishlist
+Create a wishlist for gift ideas. When adding items, URLs are optional (just helpful if you have a specific thing in mind)
+
+`.wishlist add item [url]` `.wishlist list [@user]` `.wishlist claims` `.wishlist remove id` `.wishlist claim @user id` `.wishlist unclaim id`
+
+Use `/wishlist` interactions on Discord if you want claims and claimed-item lists to be private (i.e. bot responses will only be visible to you). Text commands of course are visible to everyone
+
+```html
+<Katzedecimal> .wishlist add rye whiskey https://ub3r-b0t.com/fieldrye.html
+<UB3R-B0T> Added wishlist item #1: rye whiskey <https://ub3r-b0t.com/fieldrye.html>
+<Katzedecimal> .wishlist list
+<UB3R-B0T> Your wishlist:
+           #1: rye whiskey <https://ub3r-b0t.com/fieldrye.html>
+<Acoha> .wishlist claim @Katzedecimal 1
+<UB3R-B0T> Claimed wishlist item #1: rye whiskey
+<Katzedecimal> you should have claimed that with /wishlist instead of .wishlist so I didn't see you claim it. what a goof
+```
+
 ## trakt
 Gets a user's recently watched content from https://trakt.tv
 
