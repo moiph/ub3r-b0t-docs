@@ -979,15 +979,17 @@ Terminates your user data (weather settings, quotes, timers, etc)
 <UB3R-B0T> you have been terminated
 ```
 ## time
-Gets the current time for you or another user, if a timezone has been set (See [weather](#weather) for location setting which will configure your timezone)
+Gets the current time for you, another user, or a location. User lookups require a saved timezone; see [weather](#weather) to set your location and timezone. Looking up a location does not change your saved settings.
 
-`.time` `.time @user`
+`.time` `.time @user` `.time location`
 
 ```html
 <bert> .time
-<UB3R-B0T> Current time: 17:45 (UTC -07:00:00)
+<UB3R-B0T> Current time for you (why are you asking me? waste of my time tbh): 17:45 (UTC -07:00:00)
 <bert> .time @lewis
-<UB3R-B0T> Current time: 00:45 (UTC 0:00:00)
+<UB3R-B0T> Current time for @lewis: 00:45 (UTC 00:00:00)
+<bert> .time tokyo
+<UB3R-B0T> Current time in tokyo: 09:45 (Asia/Tokyo, UTC +09:00)
 ```
 
 ## timer
