@@ -1184,6 +1184,8 @@ Adds the bot to the voice channel you're connected to (Discord). Use .dvoice to 
 ## weather
 Check the local weather! You can also save your location so that you don't need to provide a location every time. The other variants (fw/sw/nw etc) give weather data back in other, arguably more fun, ways... [Powered by OpenWeather](https://openweathermap.org/)
 
+When available, weather results include a modelled US Air Quality Index (AQI) and its health category. Air quality data is provided by [Open-Meteo](https://open-meteo.com/) under the [CC BY 4.0 licence](https://creativecommons.org/licenses/by/4.0/).
+
 Additionally, you can allow others to lookup your weather via `set public`.  
 To restrict, use `set private`. 
 Or to clear your location entirely, use `clear` or `remove`
@@ -1218,6 +1220,18 @@ Aliases: `w` `sw` `fw` `nw`
 ```html
 <apples> .w clear
 <UB3R-B0T> Your weather location has been removed
+```
+
+## radar
+Displays a radar image for your saved weather location or a specified location. Radar coverage may not available everywhere depends on if the data providers have the data
+
+`.radar` `.radar location`
+
+Radar data is provided by [RainViewer](https://www.rainviewer.com/) and the map background uses [OpenStreetMap contributors](https://www.openstreetmap.org/copyright).
+
+```html
+<sasha> .radar
+<UB3R-B0T> (radar image output, use your imagination for this example)
 ```
 
 ## wc
