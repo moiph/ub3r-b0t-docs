@@ -130,13 +130,13 @@ Aliases: `bday`
 ```
 
 ## book
-Pulls the top search result from https://goodreads.com
+Pulls the top search result from https://openlibrary.org
 
 `.book title`
 
 ```html
 <steve> .book project hail mary
-<UB3R-B0T> Project Hail Mary by Andy Weir | Published: 2021 | https://www.goodreads.com/book/show/54493401-project-hail-mary | Author page: https://www.goodreads.com/author/show/6540057.Andy_Weir
+<UB3R-B0T> Project Hail Mary by Andy Weir | Published: 2021 | <https://openlibrary.org/works/OL...>
 ```
 
 
@@ -406,9 +406,9 @@ Aliases: `lastfm`
 ```
 
 ## fml
-Pulls a random quote from http://fmylife.com.
-> [!NOTE]
-> This command is currently busted. FML shut off their API, so `.fml` is broken until they fix it, someday™
+Pulls a random quote from [FMyLife](https://www.fmylife.com).
+
+`.fml`
 
 ```html
 <arc_> .fml
