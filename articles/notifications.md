@@ -5,6 +5,7 @@ Everyone loves notifications right? UB3R-B0T supports notifications from various
 - Bluesky
 - Mastodon.social
 - Picarto
+- Reddit
 - RSS
 - Twitch
 - YouTube
