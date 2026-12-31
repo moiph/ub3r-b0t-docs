@@ -4,5 +4,7 @@
   href: commands.md
 - name: Notifications
   href: notifications.md
+- name: Chat stats
+  href: chat-stats.md
 - name: FAQ
   href: faq.md

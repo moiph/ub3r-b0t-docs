@@ -922,6 +922,21 @@ I repeat this is not a music streaming bot.
 > [!IMPORTANT]
 > NO MUSIC STREAMING. NEVER
 
+## stats
+Links to your server's [chat stats](chat-stats.md) page, or manages whether you are counted. (Discord/Fluxer only, enabling chat stats currently require a patron sponsored server)
+
+`.stats list` `.stats optout` `.stats optin`
+
+> [!NOTE]
+> `optout confirm` stops counting you on all servers and deletes your existing statistics.
+
+```html
+<artemis> .stats optout confirm
+<UB3R-B0T> You have opted out of chat statistics and your existing statistics were deleted.
+<debz> .stats list
+<UB3R-B0T> (link to stats like https://ub3r-b0t.com/stats-example)
+```
+
 ## steam
 Returns basic stats from steamcommunity.com for the given user. Note: The username given must be set as a custom URL. If you provide a game acronym (eg tf2) you'll get specific game stats rather than general steam stats.
 
@@ -970,7 +985,7 @@ flog moiph mercilessly.
 ```
 
 ## terminate
-Terminates your user data (weather settings, quotes, timers, etc)
+Terminates your user data (weather settings, quotes, timers, chat stats, etc)
 
 `.terminate`
 

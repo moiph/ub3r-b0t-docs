@@ -8,6 +8,9 @@ No, and it will never be added.
 ## How do I set up Bluesky / YouTube / Twitch / Picarto / RSS?
 See [Notifications](notifications.md)
 
+## How do I set up chat stats? Or stop being counted in them?
+See [Chat stats](chat-stats.md). To opt out, use `stats optout`.
+
 ## The admin panel isn't loading.
 Verify you aren't running any extensions that are blocking scripts / network calls, e.g. Privacy Badger.
 

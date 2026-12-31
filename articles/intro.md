@@ -39,6 +39,11 @@ UB3R-B0T supports notifications from various sources:
 Configuration of each type can be done in the [Admin panel](https://ub3r-b0t.com/admin) (Currently Discord/Fluxer only)
 
 
+## Chat stats
+
+Patron sponsored Discord/Fluxer servers can generate an mIRCStats style activity page. See [Chat stats](chat-stats.md).
+
+
 ## FAQ
 
 You can find a list of frequently asked questions here: [FAQ](faq.md)
