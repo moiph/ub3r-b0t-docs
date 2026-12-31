@@ -9,4 +9,4 @@ Enable it and pick which channels to count in the [Admin panel](https://ub3r-b0t
 Example stats: [https://ub3r-b0t.com/stats-example](https://ub3r-b0t.com/stats-example)
 
 ## Privacy
-Message text is never stored, only counts and things like names and emoji used. Don't want to be counted? See the [stats command](commands.md#stats).
+Message text is never stored, only counts and things like names and emoji used. Servers must opt-in. For individual opt-out see the [stats command](commands.md#stats)
