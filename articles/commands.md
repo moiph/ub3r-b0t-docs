@@ -923,7 +923,7 @@ I repeat this is not a music streaming bot.
 > NO MUSIC STREAMING. NEVER
 
 ## stats
-Links to your server's [chat stats](chat-stats.md) page, or manages whether you are counted. (Discord/Fluxer only, enabling chat stats currently require a patron sponsored server)
+Links to your server's [chat stats](chat-stats.md) page, or manages whether you are counted. (Discord/Fluxer only, enabling chat stats currently requires manual update or a patron sponsored server; ask in the support server)
 
 `.stats list` `.stats optout` `.stats optin`
 
